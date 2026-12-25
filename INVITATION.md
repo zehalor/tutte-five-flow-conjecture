@@ -1,3 +1,7 @@
 # 邀请协作：图特五流猜想的十二圈消除问题
 
-[合作邀请](https://github.com/zehalor/tutte-five-flow-conjecture/issues/1)
+我是 zehalor，正在研究 Goldbach 五流研究台的十二圈消除问题。欢迎参与图论推导、Lean 4 形式化或独立复核。
+
+请在 [合作邀请](https://github.com/zehalor/tutte-five-flow-conjecture/issues/1) 留下可公开的研究方向和愿意承担的部分，避免重复计算。请勿贴出未公开的证明、代码或计算证书。
+
+交换资料前，先约定保密范围、署名和提交方式。未经参与者同意，不单独发布或提交共同成果。积分以平台实际结算为准。
